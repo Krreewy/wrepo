@@ -1110,6 +1110,111 @@ build test/test_merge_sort.exe: CXX_EXECUTABLE_LINKER__test_merge_sort_ test/CMa
   TARGET_PDB = test_merge_sort.exe.dbg
   TARGET_SUPPORT_DIR = test\CMakeFiles\test_merge_sort.dir
 
+# =============================================================================
+# Object build statements for EXECUTABLE target test_intro_sort
+
+
+#############################################
+# Order-only phony target for test_intro_sort
+
+build cmake_object_order_depends_target_test_intro_sort: phony || cmake_object_order_depends_target_gtest cmake_object_order_depends_target_sort
+
+build test/CMakeFiles/test_intro_sort.dir/test_intro_sort.cpp.obj: CXX_COMPILER__test_intro_sort_unscanned_ C$:/Users/alone/wrepo/2026_11_16_sort_cmake/src/test/test_intro_sort.cpp || cmake_object_order_depends_target_test_intro_sort
+  DEP_FILE = test\CMakeFiles\test_intro_sort.dir\test_intro_sort.cpp.obj.d
+  FLAGS = -std=gnu++17
+  INCLUDES = -IC:/Users/alone/wrepo/2026_11_16_sort_cmake/src/sort -isystem C:/Users/alone/wrepo/2026_11_16_sort_cmake/lib/googletest/googletest/include -isystem C:/Users/alone/wrepo/2026_11_16_sort_cmake/lib/googletest/googletest
+  OBJECT_DIR = test\CMakeFiles\test_intro_sort.dir
+  OBJECT_FILE_DIR = test\CMakeFiles\test_intro_sort.dir
+  TARGET_SUPPORT_DIR = test\CMakeFiles\test_intro_sort.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_intro_sort
+
+
+#############################################
+# Link the executable test\test_intro_sort.exe
+
+build test/test_intro_sort.exe: CXX_EXECUTABLE_LINKER__test_intro_sort_ test/CMakeFiles/test_intro_sort.dir/test_intro_sort.cpp.obj | lib/libgtest.a sort/libsort.dll.a || lib/libgtest.a sort/libsort.dll
+  LINK_LIBRARIES = lib/libgtest.a  sort/libsort.dll.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = test\CMakeFiles\test_intro_sort.dir
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\alone\wrepo\2026_11_16_sort_cmake\build_ninja\test && "C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/sort/libsort.dll C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/test"
+  PRE_LINK = cd .
+  TARGET_FILE = test\test_intro_sort.exe
+  TARGET_IMPLIB = test\libtest_intro_sort.dll.a
+  TARGET_PDB = test_intro_sort.exe.dbg
+  TARGET_SUPPORT_DIR = test\CMakeFiles\test_intro_sort.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_msd_sort
+
+
+#############################################
+# Order-only phony target for test_msd_sort
+
+build cmake_object_order_depends_target_test_msd_sort: phony || cmake_object_order_depends_target_gtest cmake_object_order_depends_target_sort
+
+build test/CMakeFiles/test_msd_sort.dir/test_msd_sort.cpp.obj: CXX_COMPILER__test_msd_sort_unscanned_ C$:/Users/alone/wrepo/2026_11_16_sort_cmake/src/test/test_msd_sort.cpp || cmake_object_order_depends_target_test_msd_sort
+  DEP_FILE = test\CMakeFiles\test_msd_sort.dir\test_msd_sort.cpp.obj.d
+  FLAGS = -std=gnu++17
+  INCLUDES = -IC:/Users/alone/wrepo/2026_11_16_sort_cmake/src/sort -isystem C:/Users/alone/wrepo/2026_11_16_sort_cmake/lib/googletest/googletest/include -isystem C:/Users/alone/wrepo/2026_11_16_sort_cmake/lib/googletest/googletest
+  OBJECT_DIR = test\CMakeFiles\test_msd_sort.dir
+  OBJECT_FILE_DIR = test\CMakeFiles\test_msd_sort.dir
+  TARGET_SUPPORT_DIR = test\CMakeFiles\test_msd_sort.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_msd_sort
+
+
+#############################################
+# Link the executable test\test_msd_sort.exe
+
+build test/test_msd_sort.exe: CXX_EXECUTABLE_LINKER__test_msd_sort_ test/CMakeFiles/test_msd_sort.dir/test_msd_sort.cpp.obj | lib/libgtest.a sort/libsort.dll.a || lib/libgtest.a sort/libsort.dll
+  LINK_LIBRARIES = lib/libgtest.a  sort/libsort.dll.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = test\CMakeFiles\test_msd_sort.dir
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\alone\wrepo\2026_11_16_sort_cmake\build_ninja\test && "C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/sort/libsort.dll C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/test"
+  PRE_LINK = cd .
+  TARGET_FILE = test\test_msd_sort.exe
+  TARGET_IMPLIB = test\libtest_msd_sort.dll.a
+  TARGET_PDB = test_msd_sort.exe.dbg
+  TARGET_SUPPORT_DIR = test\CMakeFiles\test_msd_sort.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_lsd_sort
+
+
+#############################################
+# Order-only phony target for test_lsd_sort
+
+build cmake_object_order_depends_target_test_lsd_sort: phony || cmake_object_order_depends_target_gtest cmake_object_order_depends_target_sort
+
+build test/CMakeFiles/test_lsd_sort.dir/test_lsd_sort.cpp.obj: CXX_COMPILER__test_lsd_sort_unscanned_ C$:/Users/alone/wrepo/2026_11_16_sort_cmake/src/test/test_lsd_sort.cpp || cmake_object_order_depends_target_test_lsd_sort
+  DEP_FILE = test\CMakeFiles\test_lsd_sort.dir\test_lsd_sort.cpp.obj.d
+  FLAGS = -std=gnu++17
+  INCLUDES = -IC:/Users/alone/wrepo/2026_11_16_sort_cmake/src/sort -isystem C:/Users/alone/wrepo/2026_11_16_sort_cmake/lib/googletest/googletest/include -isystem C:/Users/alone/wrepo/2026_11_16_sort_cmake/lib/googletest/googletest
+  OBJECT_DIR = test\CMakeFiles\test_lsd_sort.dir
+  OBJECT_FILE_DIR = test\CMakeFiles\test_lsd_sort.dir
+  TARGET_SUPPORT_DIR = test\CMakeFiles\test_lsd_sort.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_lsd_sort
+
+
+#############################################
+# Link the executable test\test_lsd_sort.exe
+
+build test/test_lsd_sort.exe: CXX_EXECUTABLE_LINKER__test_lsd_sort_ test/CMakeFiles/test_lsd_sort.dir/test_lsd_sort.cpp.obj | lib/libgtest.a sort/libsort.dll.a || lib/libgtest.a sort/libsort.dll
+  LINK_LIBRARIES = lib/libgtest.a  sort/libsort.dll.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = test\CMakeFiles\test_lsd_sort.dir
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\alone\wrepo\2026_11_16_sort_cmake\build_ninja\test && "C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/sort/libsort.dll C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/test"
+  PRE_LINK = cd .
+  TARGET_FILE = test\test_lsd_sort.exe
+  TARGET_IMPLIB = test\libtest_lsd_sort.dll.a
+  TARGET_PDB = test_lsd_sort.exe.dbg
+  TARGET_SUPPORT_DIR = test\CMakeFiles\test_lsd_sort.dir
+
 
 #############################################
 # Utility command for test
@@ -1221,7 +1326,7 @@ build benchmark/CMakeFiles/benchmark.dir/main.cpp.obj: CXX_COMPILER__benchmark_u
 build benchmark/benchmark.exe: CXX_EXECUTABLE_LINKER__benchmark_ benchmark/CMakeFiles/benchmark.dir/main.cpp.obj | sort/libsort.dll.a || sort/libsort.dll
   LINK_LIBRARIES = sort/libsort.dll.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = benchmark\CMakeFiles\benchmark.dir
-  POST_BUILD = cd .
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\alone\wrepo\2026_11_16_sort_cmake\build_ninja\benchmark && "C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/sort/libsort.dll C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/benchmark"
   PRE_LINK = cd .
   TARGET_FILE = benchmark\benchmark.exe
   TARGET_IMPLIB = benchmark\libbenchmark.dll.a
@@ -1356,9 +1461,27 @@ build test_prep/test_insert_sort_binary_search: phony test/test_insert_sort_bina
 
 
 #############################################
+# Build dependencies for test test_intro_sort
+
+build test_prep/test_intro_sort: phony test/test_intro_sort.exe
+
+
+#############################################
+# Build dependencies for test test_lsd_sort
+
+build test_prep/test_lsd_sort: phony test/test_lsd_sort.exe
+
+
+#############################################
 # Build dependencies for test test_merge_sort
 
 build test_prep/test_merge_sort: phony test/test_merge_sort.exe
+
+
+#############################################
+# Build dependencies for test test_msd_sort
+
+build test_prep/test_msd_sort: phony test/test_msd_sort.exe
 
 
 #############################################
@@ -1400,7 +1523,7 @@ build test_prep/test_shell_sort: phony test/test_shell_sort.exe
 #############################################
 # Build dependencies for all tests
 
-build test_prep/all: phony test_prep/test_bubble_sort_classic test_prep/test_bubble_sort_no_swaped_opt test_prep/test_bubble_sort_opt test_prep/test_comb_sort test_prep/test_heap_sort test_prep/test_insert_sort test_prep/test_insert_sort_binary_search test_prep/test_merge_sort test_prep/test_odd_even_sort test_prep/test_quick_sort test_prep/test_selection_sort test_prep/test_shaker_sort test_prep/test_shaker_sort_opt test_prep/test_shell_sort
+build test_prep/all: phony test_prep/test_bubble_sort_classic test_prep/test_bubble_sort_no_swaped_opt test_prep/test_bubble_sort_opt test_prep/test_comb_sort test_prep/test_heap_sort test_prep/test_insert_sort test_prep/test_insert_sort_binary_search test_prep/test_intro_sort test_prep/test_lsd_sort test_prep/test_merge_sort test_prep/test_msd_sort test_prep/test_odd_even_sort test_prep/test_quick_sort test_prep/test_selection_sort test_prep/test_shaker_sort test_prep/test_shaker_sort_opt test_prep/test_shell_sort
 
 # =============================================================================
 # Target aliases.
@@ -1457,9 +1580,21 @@ build test_insert_sort_binary_search: phony test/test_insert_sort_binary_search.
 
 build test_insert_sort_binary_search.exe: phony test/test_insert_sort_binary_search.exe
 
+build test_intro_sort: phony test/test_intro_sort.exe
+
+build test_intro_sort.exe: phony test/test_intro_sort.exe
+
+build test_lsd_sort: phony test/test_lsd_sort.exe
+
+build test_lsd_sort.exe: phony test/test_lsd_sort.exe
+
 build test_merge_sort: phony test/test_merge_sort.exe
 
 build test_merge_sort.exe: phony test/test_merge_sort.exe
+
+build test_msd_sort: phony test/test_msd_sort.exe
+
+build test_msd_sort.exe: phony test/test_msd_sort.exe
 
 build test_odd_even_sort: phony test/test_odd_even_sort.exe
 
@@ -1535,7 +1670,7 @@ build sort/all: phony sort/libsort.dll
 #############################################
 # Folder: C:/Users/alone/wrepo/2026_11_16_sort_cmake/build_ninja/test
 
-build test/all: phony test/test_bubble_sort_classic.exe test/test_bubble_sort_no_swaped_opt.exe test/test_bubble_sort_opt.exe test/test_shaker_sort.exe test/test_shaker_sort_opt.exe test/test_odd_even_sort.exe test/test_comb_sort.exe test/test_selection_sort.exe test/test_insert_sort.exe test/test_insert_sort_binary_search.exe test/test_shell_sort.exe test/test_heap_sort.exe test/test_quick_sort.exe test/test_merge_sort.exe
+build test/all: phony test/test_bubble_sort_classic.exe test/test_bubble_sort_no_swaped_opt.exe test/test_bubble_sort_opt.exe test/test_shaker_sort.exe test/test_shaker_sort_opt.exe test/test_odd_even_sort.exe test/test_comb_sort.exe test/test_selection_sort.exe test/test_insert_sort.exe test/test_insert_sort_binary_search.exe test/test_shell_sort.exe test/test_heap_sort.exe test/test_quick_sort.exe test/test_merge_sort.exe test/test_intro_sort.exe test/test_msd_sort.exe test/test_lsd_sort.exe
 
 # =============================================================================
 # Built-in targets

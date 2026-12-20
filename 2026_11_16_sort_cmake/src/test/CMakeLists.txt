@@ -14,6 +14,9 @@ set(TESTS
     heap_sort
     quick_sort
     merge_sort
+    intro_sort
+    msd_sort
+    lsd_sort
 )
 foreach(TEST_NAME ${TESTS})
 

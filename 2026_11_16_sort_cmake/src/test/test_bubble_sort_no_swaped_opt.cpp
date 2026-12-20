@@ -2,45 +2,51 @@
 #include <gtest/gtest.h>
 #include "sort.hpp"
 
-// Тест 1. Обычный неотсортированный массив
-TEST(BubbleSortNoSwapedOpt, UnsortedArray) {
-    int arr[] = {5, 2, 8, 1, 3};
-    const int size = 5;
+TEST(BubbleSortNoSwappedOpt, without_equal_elemens) {
+    int actual[] = {1, 8, 2, 5, 3, 11};
+    const int actual_size = sizeof(actual) / sizeof(actual[0]);
+    int expected[] = {1, 2, 3, 5, 8, 11};
 
-    const int expected[] = {1, 2, 3, 5, 8};
+    biv::bubble_sort_no_swaped_opt(actual, actual_size);
 
-    biv::bubble_sort_no_swaped_opt(arr, size);
-
-    for (int i = 0; i < size; i++) {
-        EXPECT_EQ(arr[i], expected[i]);
+    for (int i = 0; i < actual_size; i++) {
+        ASSERT_EQ(expected[i], actual[i])
+            << "Массив ожидаемый и отсортировнный отличаются в элементе с индексом "
+            << i << ": "
+            << "есть " << actual[i]
+            << ", а должен быть " << expected[i];
     }
 }
 
-// Тест 2. Уже отсортированный массив
-TEST(BubbleSortNoSwapedOpt, SortedArray) {
-    int arr[] = {1, 2, 3, 4, 5};
-    const int size = 5;
+TEST(BubbleSortNoSwappedOpt, DuplicateElements) {
+    int actual[] = {4, 2, 4, 1, 2, 1};
+    const int actual_size = sizeof(actual) / sizeof(actual[0]);
+    int expected[] = {1, 1, 2, 2, 4, 4};
 
-    const int expected[] = {1, 2, 3, 4, 5};
+    biv::bubble_sort_no_swaped_opt(actual, actual_size);
 
-    biv::bubble_sort_no_swaped_opt(arr, size);
-
-    for (int i = 0; i < size; i++) {
-        EXPECT_EQ(arr[i], expected[i]);
+    for (int i = 0; i < actual_size; i++) {
+        ASSERT_EQ(expected[i], actual[i])
+            << "Массив ожидаемый и отсортировнный отличаются в элементе с индексом "
+            << i << ": "
+            << "есть " << actual[i]
+            << ", а должен быть " << expected[i];
     }
 }
 
-// Тест 3. Массив в обратном порядке
-TEST(BubbleSortNoSwapedOpt, ReverseSortedArray) {
-    int arr[] = {5, 4, 3, 2, 1};
-    const int size = 5;
+TEST(BubbleSortNoSwappedOpt, NegativeElements) {
+    int actual[] = {-5, 3, -1, 0, -10};
+    const int actual_size = sizeof(actual) / sizeof(actual[0]);
+    int expected[] = {-10, -5, -1, 0, 3};
 
-    const int expected[] = {1, 2, 3, 4, 5};
+    biv::bubble_sort_no_swaped_opt(actual, actual_size);
 
-    biv::bubble_sort_no_swaped_opt(arr, size);
-
-    for (int i = 0; i < size; i++) {
-        EXPECT_EQ(arr[i], expected[i]);
+    for (int i = 0; i < actual_size; i++) {
+        ASSERT_EQ(expected[i], actual[i])
+            << "Массив ожидаемый и отсортировнный отличаются в элементе с индексом "
+            << i << ": "
+            << "есть " << actual[i]
+            << ", а должен быть " << expected[i];
     }
 }
 

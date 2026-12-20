@@ -18,6 +18,18 @@ void quick_sort_wrapper(int* arr, int size) {
     biv::quick_sort(arr, 0, size - 1);
 }
 
+void msd_sort_wrapper(int* arr, int size) {
+    biv::msd_sort(arr, 0, size - 1, 5);
+}
+
+void lsd_sort_wrapper(int* arr, int size) {
+    biv::lsd_sort(arr, size, 10, 6);
+}
+
+void intro_sort_wrapper(int* arr, int size) {
+    biv::intro_sort(arr, 0, size-1, 16);
+}
+
 const SortAlgorithm algorithms[] = {
     {"Bubble sort classic", biv::bubble_sort_classic},
     {"Bubble sort no swapped opt", biv::bubble_sort_no_swaped_opt},
@@ -32,7 +44,10 @@ const SortAlgorithm algorithms[] = {
     {"Shell sort", biv::shell_sort},
     {"Heap sort", biv::heap_sort},
     {"Quick sort", quick_sort_wrapper},
-    {"Merge sort", biv::merge_sort}
+    {"Merge sort", biv::merge_sort},
+    {"Intro sort", intro_sort_wrapper},
+    {"MSD sort", msd_sort_wrapper},
+    {"LSD sort", lsd_sort_wrapper}
 };
 
 const int algorithm_count =
@@ -40,7 +55,7 @@ const int algorithm_count =
 
 void generate_array(int* arr, int size) {
     std::mt19937 generator(42);
-    std::uniform_int_distribution<int> distribution(-100000, 100000);
+    std::uniform_int_distribution<int> distribution(0, 1000000);
 
     for (int i = 0; i < size; i++) {
         arr[i] = distribution(generator);
